@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BookingShowTime</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<button class="menu-bar" onclick="togglesidebar()">☰</button>
+<div class="navbar">
+  
+  <h2>🎬 BookingShowTime</h2>
+</div>
+
+<div class="side-menu" id="sideMenu">
+  <a href="index.html">Home</a>
+  <a href="#movies">Movies</a>
+  <a href="#">About</a>
+  <input id="searchBox" placeholder="Search movie...">
+</div>
+
+<section class="movies" id="movies">
+
+<div class="movie-card" data-name="Spider-Man" onclick="goShow('Spider-Man',180,'poster1.jpg')">
+<img src="assets/poster1.jpg">
+<p>Spider-Man: Brand New Day</p>
+</div>
+
+<div class="movie-card" data-name="Leo" onclick="goShow('Leo',150,'poster2.jpg')">
+<img src="assets/poster2.jpg">
+<p>Leo</p>
+</div>
+
+<div class="movie-card" data-name="Youth" onclick="goShow('Youth',120,'poster3.jpg')">
+<img src="assets/poster3.jpg">
+<p>Youth</p>
+</div>
+
+<div class="movie-card" data-name="Kadaisi Vivasayi" onclick="goShow('Kadaisi Vivasayi',100,'poster4.jpg')">
+<img src="assets/poster4.jpg">
+<p>Kadaisi Vivasayi</p>
+</div>
+</section>
+
+<footer>© 2026 BookingShowTime</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
